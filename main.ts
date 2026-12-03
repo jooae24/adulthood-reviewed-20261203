@@ -24,6 +24,10 @@ if (ENTRY.trim() !== ENTRY) {
 }
 // A doubled space reads as a typo, not a review.
 if (/  /.test(ENTRY)) throw new Error("entry has a doubled space");
+// The brief rewards a specific adult experience named precisely.
+if (!/subscription|manual|refund|bills|laundry/i.test(ENTRY)) {
+  throw new Error("entry should name a specific adult experience");
+}
 if (!/Would not recommend/i.test(ENTRY)) {
   // The brief demands a store review's voice: the verdict must show.
   throw new Error("entry should read as a store review of adulthood");
