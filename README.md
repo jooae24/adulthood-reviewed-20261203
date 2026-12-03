@@ -12,6 +12,8 @@ The program validates the sentence against the 160-character and 25-word limits 
 
 Three self-written variants were compared pairwise against the judge brief (one-sentence product review of adulthood, real joke from a recognizable adult truth, specific experience, store-review voice, few words). The "customer service never answers" variant lost on quotability — its complaint is generic where the subscription image is specific and painfully exact — and a laundry-and-Sunday-evenings draft lost for naming the experience without a joke in it; the subscription-renews line won on a truth every adult recognizes in one read.
 
+A second pass added a specific-experience guard to main.ts so the review keeps naming a real adult detail.
+
 ## Run it
 
 ```sh
